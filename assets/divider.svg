@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="60" viewBox="0 0 900 60" role="img" aria-label="Circuit trace divider">
+<defs>
+  
+<linearGradient id="sk" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#070b10"/>
+  <stop offset="0.55" stop-color="#0c1520"/>
+  <stop offset="1" stop-color="#111d2b"/>
+</linearGradient>
+<linearGradient id="sk2" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#162838"/>
+  <stop offset="1" stop-color="#0a131c"/>
+</linearGradient>
+<linearGradient id="accentBar" x1="0" x2="1">
+  <stop offset="0" stop-color="#c98a54"/>
+  <stop offset="0.5" stop-color="#2ee6a6"/>
+  <stop offset="1" stop-color="#38bdf8"/>
+</linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+  <path d="M24 0H0V24" fill="none" stroke="#182736" stroke-width="0.6" opacity="0.45"/>
+</pattern>
+<filter id="gl" x="-30%" y="-30%" width="160%" height="160%">
+  <feGaussianBlur stdDeviation="4"/>
+</filter>
+<filter id="gl2" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="14"/>
+</filter>
+
+  <path id="dl" d="M24,38 L330,38 L354,18 L546,18 L570,38 L876,38"/>
+</defs>
+<line x1="24" y1="38" x2="876" y2="38" stroke="#1e2f40" stroke-width="1.2"/>
+<path d="M24,38 L330,38 L354,18 L546,18 L570,38 L876,38" fill="none" stroke="#2a4359" stroke-width="2"/>
+<circle cx="354" cy="18" r="3.5" fill="#090d12" stroke="#c98a54" stroke-width="1.5"/>
+<circle cx="546" cy="18" r="3.5" fill="#090d12" stroke="#2ee6a6" stroke-width="1.5"/>
+<circle r="3" fill="#c98a54"><animateMotion dur="4.2s" repeatCount="indefinite" path="M24,38 L330,38 L354,18 L546,18 L570,38 L876,38"/></circle>
+<circle r="3" fill="#2ee6a6"><animateMotion dur="4.2s" begin="2.1s" repeatCount="indefinite" path="M24,38 L330,38 L354,18 L546,18 L570,38 L876,38"/></circle>
+<g transform="translate(450,24)">
+  <g><animateTransform attributeName="transform" type="rotate" values="-4 0 0;4 0 0;-4 0 0" dur="3.0s" repeatCount="indefinite"/>
+    <g transform="translate(0,0) scale(0.62)"><line x1="-24" y1="-14" x2="24" y2="14" stroke="#c98a54" stroke-width="2.2" stroke-linecap="round"/><line x1="24" y1="-14" x2="-24" y2="14" stroke="#c98a54" stroke-width="2.2" stroke-linecap="round"/><circle cx="-24" cy="-14" r="10" fill="none" stroke="#2ee6a6" stroke-width="1.3" stroke-dasharray="5 3"></circle><circle cx="24" cy="-14" r="10" fill="none" stroke="#38bdf8" stroke-width="1.3" stroke-dasharray="5 3"></circle><circle cx="-24" cy="14" r="10" fill="none" stroke="#38bdf8" stroke-width="1.3" stroke-dasharray="5 3"></circle><circle cx="24" cy="14" r="10" fill="none" stroke="#2ee6a6" stroke-width="1.3" stroke-dasharray="5 3"></circle><rect x="-9" y="-7" width="18" height="14" rx="3" fill="#0d1720" stroke="#c98a54" stroke-width="1.6"/><circle cx="0" cy="0" r="2.6" fill="#2ee6a6"><animate attributeName="opacity" values="1;0.25;1" dur="1.2s" repeatCount="indefinite"/></circle></g>
+  </g>
+</g>
+</svg>
