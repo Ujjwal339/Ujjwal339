@@ -115,7 +115,7 @@ endmodule
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/Ujjwal339/servillance-camera-using-telegram-bot-and-rasberry-pi3">
+      <a href="https://github.com/Ujjwal339/surveillance-camera-using-telegram-bot-and-raspberry-pi3">
         <img src="assets/card-rpi.gif" width="100%" alt="Raspberry Pi 3 Telegram Surveillance Node"/>
       </a>
     </td>
