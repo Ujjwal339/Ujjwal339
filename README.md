@@ -2,11 +2,6 @@
 
 <img src="assets/hero-scene.svg" width="100%" alt="Ujjwal Kumar - Silicon, UAV Autonomy, Edge ML"/>
 
-<br/>
-
-<img src="assets/uav-radar.gif" width="420" alt="C-UAS autonomous tracking and MAVLink telemetry HUD"/>
-
-<sub><code>C-UAS // live autonomous tracking, 8-state Kalman prediction &amp; MAVLink telemetry loop</code></sub>
 
 <br/><br/>
 
