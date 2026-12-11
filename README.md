@@ -11,7 +11,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ujjwal339.vercel.app-c98a54?style=for-the-badge&logo=vercel&logoColor=white&labelColor=090d12)](https://portfolio-ebon-six-ia8cs91egm.vercel.app/#contact)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ujjwal339.vercel.app-c98a54?style=for-the-badge&logo=vercel&logoColor=white&labelColor=090d12)](https://portfolio-ujjwal339.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ujjwal%20Kumar-38bdf8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=090d12)](https://www.linkedin.com/in/ujjwal-kumar-07b4322a6)
 [![Email](https://img.shields.io/badge/Email-kaushalujjwal261%40gmail.com-2ee6a6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=090d12)](mailto:kaushalujjwal261@gmail.com)
 [![Certificates](https://img.shields.io/badge/Certificates-View_Repo-a78bfa?style=for-the-badge&logo=github&logoColor=white&labelColor=090d12)](https://github.com/Ujjwal339/certificates)
@@ -198,7 +198,7 @@ flowchart LR
 <img src="assets/h-records.svg" width="100%" alt="Chapter 06: Telemetry &amp; Records"/>
 
 [![Followers](https://img.shields.io/github/followers/Ujjwal339?style=for-the-badge&label=FOLLOWERS&color=2ee6a6&labelColor=090d12)](https://github.com/Ujjwal339?tab=followers)
-[![Public Repos](https://img.shields.io/badge/PUBLIC%20REPOS-17-c98a54?style=for-the-badge&labelColor=090d12)](https://github.com/Ujjwal339?tab=repositories)
+[![Public Repos](https://img.shields.io/badge/PUBLIC%20REPOS-18-c98a54?style=for-the-badge&labelColor=090d12)](https://github.com/Ujjwal339?tab=repositories)
 [![Contributions](https://img.shields.io/badge/1Y%20CONTRIBUTIONS-158-38bdf8?style=for-the-badge&labelColor=090d12)](https://github.com/Ujjwal339)
 
 <br/>
