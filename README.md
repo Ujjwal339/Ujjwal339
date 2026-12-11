@@ -28,7 +28,7 @@
 
 <img align="right" height="250" src="assets/silicon-scope.gif" alt="Silicon and Embedded Logic Analyzer Scope"/>
 
-I am **Ujjwal Kumar**, a B.Tech **Electronics & Communication Engineering** undergraduate at **IIIT Manipur** (2023–2027, CGPA **8.02**) working across the boundary of **custom silicon**, **drone & embedded hardware**, and **edge ML deployment**. My work spans from taking an 11-tap CSHM FIR filter through a full **90nm CMOS RTL-to-GDSII** tape-out and closing timing on a **5-stage RV32I RISC-V core**, to building onboard **Counter-UAS perception & MAVLink guidance** pipelines for **NVIDIA Jetson Orin + Pixhawk** and **lightweight UAV multispectral ML models** for offline field deployment.
+I am **Ujjwal Kumar**, a B.Tech **Electronics & Communication Engineering** undergraduate at **IIIT Manipur** (2023–2027, CGPA **8.33**) working across the boundary of **custom silicon**, **drone & embedded hardware**, and **edge ML deployment**. My work spans from taking an 11-tap CSHM FIR filter through a full **90nm CMOS RTL-to-GDSII** tape-out and closing timing on a **5-stage RV32I RISC-V core**, to building onboard **Counter-UAS perception & MAVLink guidance** pipelines for **NVIDIA Jetson Orin + Pixhawk** and **lightweight UAV multispectral ML models** for offline field deployment.
 
 - **NIELIT Virtual Academy (MeitY):** Online Internships in **RTL Design (Verilog HDL)** & **HLS Programming (C/C++)**
 - **IIT (ISM) Dhanbad:** Bootcamp on **Electronics for Unmanned Aerial Systems** (Pixhawk quadcopter build)
