@@ -2,19 +2,24 @@
 
 <img src="assets/hero-scene.svg" width="100%" alt="Ujjwal Kumar - Silicon, UAV Autonomy, Edge ML"/>
 
+<br/>
+
+<img src="assets/uav-radar.gif" width="420" alt="C-UAS autonomous tracking and MAVLink telemetry HUD"/>
+
+<sub><code>C-UAS // live autonomous tracking, 8-state Kalman prediction &amp; MAVLink telemetry loop</code></sub>
 
 <br/><br/>
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=C98A54&center=true&vCenter=true&width=780&lines=Counter-UAS+Autonomy%3A+YOLO11n+%2B+Kalman+%2B+MAVLink+on+Jetson+%26+Pixhawk;VLSI+%26+Silicon%3A+90nm+RTL-to-GDSII+%26+125+MHz+RV32I+RISC-V;Embedded+%26+UAV%3A+Bare-Metal+ATmega2560%2C+ESP32+%26+Raspberry+Pi;Edge+ML%3A+Multispectral+UAV+NPK+Mapping+%26+Real-Time+Vision" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=500&size=21&duration=3200&pause=900&color=FFFFFF&center=true&vCenter=true&width=780&lines=Counter-UAS+Autonomy%3A+YOLO11n+%2B+Kalman+%2B+MAVLink+on+Jetson+%26+Pixhawk;VLSI+%26+Silicon%3A+90nm+RTL-to-GDSII+%26+125+MHz+RV32I+RISC-V;Embedded+%26+UAV%3A+Bare-Metal+ATmega2560%2C+ESP32+%26+Raspberry+Pi;Edge+ML%3A+Multispectral+UAV+NPK+Mapping+%26+Real-Time+Vision" alt="Typing animation"/>
 </a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ujjwal339.vercel.app-c98a54?style=for-the-badge&logo=vercel&logoColor=white&labelColor=090d12)](https://portfolio-ujjwal339.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ujjwal%20Kumar-38bdf8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=090d12)](https://www.linkedin.com/in/ujjwal-kumar-07b4322a6)
-[![Email](https://img.shields.io/badge/Email-kaushalujjwal261%40gmail.com-2ee6a6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=090d12)](mailto:kaushalujjwal261@gmail.com)
-[![Certificates](https://img.shields.io/badge/Certificates-View_Repo-a78bfa?style=for-the-badge&logo=github&logoColor=white&labelColor=090d12)](https://github.com/Ujjwal339/certificates)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ujjwal339.vercel.app-1c1c22?style=for-the-badge&logo=vercel&logoColor=white&labelColor=09090d)](https://portfolio-ujjwal339.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ujjwal%20Kumar-1c1c22?style=for-the-badge&logo=linkedin&logoColor=93c5fd&labelColor=09090d)](https://www.linkedin.com/in/ujjwal-kumar-07b4322a6)
+[![Email](https://img.shields.io/badge/Email-kaushalujjwal261%40gmail.com-1c1c22?style=for-the-badge&logo=gmail&logoColor=f0abfc&labelColor=09090d)](mailto:kaushalujjwal261@gmail.com)
+[![Certificates](https://img.shields.io/badge/Certificates-View_Repo-1c1c22?style=for-the-badge&logo=github&logoColor=fdba74&labelColor=09090d)](https://github.com/Ujjwal339/certificates)
 
 <br/>
 
@@ -28,7 +33,7 @@
 
 <img align="right" height="250" src="assets/silicon-scope.gif" alt="Silicon and Embedded Logic Analyzer Scope"/>
 
-I am **Ujjwal Kumar**, a B.Tech **Electronics & Communication Engineering** undergraduate at **IIIT Manipur** (2023–2027, CGPA **8.33**) working across the boundary of **custom silicon**, **drone & embedded hardware**, and **edge ML deployment**. My work spans from taking an 11-tap CSHM FIR filter through a full **90nm CMOS RTL-to-GDSII** tape-out and closing timing on a **5-stage RV32I RISC-V core**, to building onboard **Counter-UAS perception & MAVLink guidance** pipelines for **NVIDIA Jetson Orin + Pixhawk** and **lightweight UAV multispectral ML models** for offline field deployment.
+I am **Ujjwal Kumar**, a B.Tech **Electronics & Communication Engineering** undergraduate at **IIIT Manipur** (2023–2027, CGPA **8.02**) working across the boundary of **custom silicon**, **drone & embedded hardware**, and **edge ML deployment**. My work spans from taking an 11-tap CSHM FIR filter through a full **90nm CMOS RTL-to-GDSII** tape-out and closing timing on a **5-stage RV32I RISC-V core**, to building onboard **Counter-UAS perception & MAVLink guidance** pipelines for **NVIDIA Jetson Orin + Pixhawk** and **lightweight UAV multispectral ML models** for offline field deployment.
 
 - **NIELIT Virtual Academy (MeitY):** Online Internships in **RTL Design (Verilog HDL)** & **HLS Programming (C/C++)**
 - **IIT (ISM) Dhanbad:** Bootcamp on **Electronics for Unmanned Aerial Systems** (Pixhawk quadcopter build)
@@ -115,7 +120,7 @@ endmodule
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/Ujjwal339/surveillance-camera-using-telegram-bot-and-raspberry-pi3">
+      <a href="https://github.com/Ujjwal339/servillance-camera-using-telegram-bot-and-rasberry-pi3">
         <img src="assets/card-rpi.gif" width="100%" alt="Raspberry Pi 3 Telegram Surveillance Node"/>
       </a>
     </td>
@@ -181,14 +186,14 @@ flowchart LR
     F --> G
     G --> E
 
-    style A fill:#090d12,stroke:#c98a54,color:#fff
-    style B fill:#090d12,stroke:#a78bfa,color:#fff
-    style C fill:#090d12,stroke:#2ee6a6,color:#fff
-    style D fill:#090d12,stroke:#c98a54,color:#fff
-    style E fill:#090d12,stroke:#38bdf8,color:#fff
-    style F fill:#090d12,stroke:#38bdf8,color:#fff
-    style G fill:#090d12,stroke:#2ee6a6,color:#fff
-    style H fill:#090d12,stroke:#c98a54,color:#fff
+    style A fill:#0a0a10,stroke:#f0abfc,color:#fff
+    style B fill:#0a0a10,stroke:#a855f7,color:#fff
+    style C fill:#0a0a10,stroke:#ffffff,color:#fff
+    style D fill:#0a0a10,stroke:#fdba74,color:#fff
+    style E fill:#0a0a10,stroke:#ea580c,color:#fff
+    style F fill:#0a0a10,stroke:#93c5fd,color:#fff
+    style G fill:#0a0a10,stroke:#2563eb,color:#fff
+    style H fill:#0a0a10,stroke:#ffffff,color:#fff
 ```
 
 <div align="center">
@@ -197,9 +202,9 @@ flowchart LR
 
 <img src="assets/h-records.svg" width="100%" alt="Chapter 06: Telemetry &amp; Records"/>
 
-[![Followers](https://img.shields.io/github/followers/Ujjwal339?style=for-the-badge&label=FOLLOWERS&color=2ee6a6&labelColor=090d12)](https://github.com/Ujjwal339?tab=followers)
-[![Public Repos](https://img.shields.io/badge/PUBLIC%20REPOS-18-c98a54?style=for-the-badge&labelColor=090d12)](https://github.com/Ujjwal339?tab=repositories)
-[![Contributions](https://img.shields.io/badge/1Y%20CONTRIBUTIONS-158-38bdf8?style=for-the-badge&labelColor=090d12)](https://github.com/Ujjwal339)
+[![Followers](https://img.shields.io/github/followers/Ujjwal339?style=for-the-badge&label=FOLLOWERS&color=1c1c22&labelColor=09090d)](https://github.com/Ujjwal339?tab=followers)
+[![Public Repos](https://img.shields.io/badge/PUBLIC%20REPOS-17-1c1c22?style=for-the-badge&labelColor=09090d)](https://github.com/Ujjwal339?tab=repositories)
+[![Contributions](https://img.shields.io/badge/1Y%20CONTRIBUTIONS-158-1c1c22?style=for-the-badge&labelColor=09090d)](https://github.com/Ujjwal339)
 
 <br/>
 
@@ -208,11 +213,11 @@ flowchart LR
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=Ujjwal339&theme=dark&hide_border=true&background=090d12&ring=c98a54&fire=2ee6a6&currStreakLabel=38bdf8" height="170" alt="GitHub Streak Stats"/>
+<img src="https://streak-stats.demolab.com/?user=Ujjwal339&theme=dark&hide_border=true&background=09090d&ring=f0abfc&fire=fdba74&currStreakLabel=93c5fd&sideLabels=c8c8d4&currStreakNum=ffffff&sideNums=ffffff&dates=8e8e9c" height="170" alt="GitHub Streak Stats"/>
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ujjwal339&theme=tokyonight" width="84%" alt="GitHub Profile Details Summary"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ujjwal339&theme=transparent" width="84%" alt="GitHub Profile Details Summary"/>
 
 <br/>
 
@@ -232,7 +237,7 @@ flowchart LR
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Ujjwal339&style=for-the-badge&color=c98a54&labelColor=090d12)
+![Profile Views](https://komarev.com/ghpvc/?username=Ujjwal339&style=for-the-badge&color=1c1c22&labelColor=09090d)
 
 <img src="assets/trace-divider.svg" alt="circuit trace divider" width="100%"/>
 
