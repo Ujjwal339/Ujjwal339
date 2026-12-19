@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="860" height="220" viewBox="0 0 860 220" role="img" aria-label="Contribution Activity Graph for Ujjwal339">
+<defs>
+  
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#050508"/>
+  <stop offset="0.55" stop-color="#0a0a10"/>
+  <stop offset="1" stop-color="#0d0e16"/>
+</linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
+  <stop offset="1" stop-color="#ffffff" stop-opacity="0.04"/>
+</linearGradient>
+<linearGradient id="gOrchid" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#f0abfc"/>
+  <stop offset="1" stop-color="#a855f7"/>
+</linearGradient>
+<linearGradient id="gAmber" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#fdba74"/>
+  <stop offset="1" stop-color="#ea580c"/>
+</linearGradient>
+<linearGradient id="gCobalt" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#93c5fd"/>
+  <stop offset="1" stop-color="#2563eb"/>
+</linearGradient>
+<radialGradient id="mistTeal" cx="30%" cy="30%" r="65%">
+  <stop offset="0" stop-color="#0e7490" stop-opacity="0.22"/>
+  <stop offset="1" stop-color="#0e7490" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="mistOrchid" cx="72%" cy="42%" r="55%">
+  <stop offset="0" stop-color="#a855f7" stop-opacity="0.16"/>
+  <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="hairline" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+  <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.26"/>
+  <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+</linearGradient>
+<filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+  <feGaussianBlur stdDeviation="12"/>
+</filter>
+
+  <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f0abfc" stop-opacity="0.30"/>
+    <stop offset="1" stop-color="#a855f7" stop-opacity="0.01"/>
+  </linearGradient>
+  <path id="curve" d="M64,172 L127,172 L190,168.2 L253,166.3 L316,172 L379,74.7 L442,170.1 L505,53.7 L568,135.8 L631,166.3 L694,172 L757,172 L820,139.6"/>
+</defs>
+<rect width="860" height="220" rx="14" fill="url(#bg)" stroke="#ffffff" stroke-opacity="0.16"/>
+<circle cx="26" cy="26" r="4" fill="url(#gOrchid)"/>
+<text x="40" y="31" font-family="'Playfair Display',Georgia,'Times New Roman',serif" font-size="16" font-weight="500" fill="#ffffff">Contribution <tspan font-style="italic">Activity</tspan> <tspan font-family="'Inter','Segoe UI',system-ui,-apple-system,sans-serif" font-size="11.5" fill="#ffffff" fill-opacity="0.58"> · Last 12 Months (158 Total)</tspan></text>
+<g font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace">
+  <line x1="64" y1="172" x2="820" y2="172" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1"/>
+  <line x1="64" y1="133.8" x2="820" y2="133.8" stroke="#ffffff" stroke-opacity="0.08" stroke-dasharray="4 4" stroke-width="1"/>
+  <line x1="64" y1="95.7" x2="820" y2="95.7" stroke="#ffffff" stroke-opacity="0.08" stroke-dasharray="4 4" stroke-width="1"/>
+  <line x1="64" y1="57.5" x2="820" y2="57.5" stroke="#ffffff" stroke-opacity="0.08" stroke-dasharray="4 4" stroke-width="1"/>
+
+  <text x="52" y="176" font-size="10" fill="#ffffff" fill-opacity="0.52" text-anchor="end">0</text>
+  <text x="52" y="138" font-size="10" fill="#ffffff" fill-opacity="0.52" text-anchor="end">20</text>
+  <text x="52" y="100" font-size="10" fill="#ffffff" fill-opacity="0.52" text-anchor="end">40</text>
+  <text x="52" y="61" font-size="10" fill="#ffffff" fill-opacity="0.52" text-anchor="end">60</text>
+
+  <path d="M64,172 L127,172 L190,168.2 L253,166.3 L316,172 L379,74.7 L442,170.1 L505,53.7 L568,135.8 L631,166.3 L694,172 L757,172 L820,139.6 L820,172 L64,172 Z" fill="url(#areaGrad)"/>
+  <use xlink:href="#curve" fill="none" stroke="#f0abfc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <circle r="3.8" fill="#ffffff"><animateMotion dur="5s" repeatCount="indefinite"><mpath xlink:href="#curve"/></animateMotion></circle>
+
+  <circle cx="64" cy="172" r="2.8" fill="#09090d" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1.3"/>
+  <circle cx="127" cy="172" r="2.8" fill="#09090d" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1.3"/>
+  <circle cx="190" cy="168.2" r="2.8" fill="#09090d" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1.3"/>
+  <circle cx="253" cy="166.3" r="2.8" fill="#09090d" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1.3"/>
+  <circle cx="316" cy="172" r="2.8" fill="#09090d" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1.3"/>
+  <circle cx="379" cy="74.7" r="4" fill="#f0abfc" stroke="#09090d" stroke-width="1.4"/>
+  <circle cx="442" cy="170.1" r="2.8" fill="#09090d" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1.3"/>
+  <circle cx="505" cy="53.7" r="4" fill="#ffffff" stroke="#a855f7" stroke-width="1.6"/>
+  <circle cx="568" cy="135.8" r="3.5" fill="#93c5fd" stroke="#09090d" stroke-width="1.4"/>
+  <circle cx="631" cy="166.3" r="2.8" fill="#09090d" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1.3"/>
+  <circle cx="694" cy="172" r="2.8" fill="#09090d" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1.3"/>
+  <circle cx="757" cy="172" r="2.8" fill="#09090d" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1.3"/>
+  <circle cx="820" cy="139.6" r="4" fill="#fdba74" stroke="#09090d" stroke-width="1.4"/>
+
+  <text x="379" y="65" font-size="10" font-weight="600" fill="#f0abfc" text-anchor="middle">51</text>
+  <text x="505" y="45" font-size="10" font-weight="600" fill="#ffffff" text-anchor="middle">62</text>
+  <text x="568" y="125" font-size="10" font-weight="600" fill="#93c5fd" text-anchor="middle">19</text>
+  <text x="820" y="129" font-size="10" font-weight="600" fill="#fdba74" text-anchor="middle">17</text>
+
+  <text x="64" y="196" font-size="10" fill="#ffffff" fill-opacity="0.52" text-anchor="middle">Dec'25</text>
+  <text x="127" y="196" font-size="10" fill="#ffffff" fill-opacity="0.52" text-anchor="middle">Jan</text>
+  <text x="190" y="196" font-size="10" fill="#ffffff" fill-opacity="0.52" text-anchor="middle">Feb</text>
+  <text x="253" y="196" font-size="10" fill="#ffffff" fill-opacity="0.52" text-anchor="middle">Mar</text>
+  <text x="316" y="196" font-size="10" fill="#ffffff" fill-opacity="0.52" text-anchor="middle">Apr</text>
+  <text x="379" y="196" font-size="10" fill="#ffffff" fill-opacity="0.52" text-anchor="middle">May</text>
+  <text x="442" y="196" font-size="10" fill="#ffffff" fill-opacity="0.52" text-anchor="middle">Jun</text>
+  <text x="505" y="196" font-size="10" fill="#ffffff" fill-opacity="0.52" text-anchor="middle">Jul</text>
+  <text x="568" y="196" font-size="10" fill="#ffffff" fill-opacity="0.52" text-anchor="middle">Aug</text>
+  <text x="631" y="196" font-size="10" fill="#ffffff" fill-opacity="0.52" text-anchor="middle">Sep</text>
+  <text x="694" y="196" font-size="10" fill="#ffffff" fill-opacity="0.52" text-anchor="middle">Oct</text>
+  <text x="757" y="196" font-size="10" fill="#ffffff" fill-opacity="0.52" text-anchor="middle">Nov</text>
+  <text x="820" y="196" font-size="10" fill="#ffffff" fill-opacity="0.52" text-anchor="middle">Dec'26</text>
+</g>
+</svg>
